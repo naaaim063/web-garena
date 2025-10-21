@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e6f3ff;
+  color: #222;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4da6ff;
+  color: white;
+  padding: 10px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 50px;
+  border-radius: 5px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.intro img {
+  width: 45%;
+  border-radius: 10px;
+}
+.intro .text {
+  width: 50%;
+}
+
+.games {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  text-align: center;
+}
+.game {
+  width: 30%;
+}
+.game img {
+  width: 100%;
+  border-radius: 10px;
+}
+.game h3 {
+  color: #0066cc;
+}
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background: #cce6ff;
+}
+.contact .info, .contact .map {
+  width: 45%;
+}
+.contact img {
+  width: 100%;
+  border-radius: 10px;
+}
